@@ -1,6 +1,7 @@
 {
-  "name": "hello-world",
-  "version": "0.1.0",
+  "name": "{{ projectName }}",
+  "description": "{{ description }}",
+  "author": "{{ author }}",
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
